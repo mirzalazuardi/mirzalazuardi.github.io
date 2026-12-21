@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/boot.CJgX0Qic.js","_astro/smoothScroll.CmX_gevO.js","_astro/motion.BJYjmzAP.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DujfdzVc.js";e(()=>import(`./boot.CJgX0Qic.js`),__vite__mapDeps([0,1,2]));
