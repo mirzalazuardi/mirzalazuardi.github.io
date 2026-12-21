@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/introTimeline.DiY5UIji.js","_astro/smoothScroll.CmX_gevO.js","_astro/motion.BJYjmzAP.js","_astro/preload-helper.DujfdzVc.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper.DujfdzVc.js";var t=()=>e(()=>import(`./introTimeline.DiY5UIji.js`).then(e=>e.t),__vite__mapDeps([0,1,2,3]));document.addEventListener(`astro:page-load`,()=>{let e=document.querySelector(`[data-hero]`);e&&t().then(t=>t.initIntro(e))}),document.addEventListener(`astro:before-swap`,()=>{t().then(e=>e.disposeIntro())});
